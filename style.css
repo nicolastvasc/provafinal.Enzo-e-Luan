@@ -1,0 +1,462 @@
+
+
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101410;
+    color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+body > div {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+header {
+    background-color: #142b1b;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #80c342;
+}
+
+header h1 {
+    color: #80c342;
+    font-size: 48px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    color: white;
+    font-size: 23px;
+}
+
+header p {
+    color: #c5d5c2;
+}
+
+/* =================================
+   MENU
+================================= */
+
+nav {
+    background-color: #1b211c;
+    padding: 12px;
+    border-bottom: 1px solid #416b32;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav a {
+    color: #a1d66d;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* =================================
+   CAPA GIGANTE DO WALTER WHITE
+================================= */
+
+.capa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        100deg,
+        #101410,
+        #203b22,
+        #101410
+    );
+
+    min-height: 600px;
+    padding: 25px;
+    margin: 0;
+
+    border: none;
+    border-radius: 0;
+
+    overflow: hidden;
+}
+
+.capa-texto {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.capa-texto .subtitulo {
+    color: #a1d66d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.capa-texto h1 {
+    color: #80c342;
+    font-size: 65px;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+.capa-texto h2 {
+    color: white;
+    border: none;
+    padding: 0;
+    font-size: 35px;
+    margin: 0 0 20px 0;
+}
+
+.capa-texto p {
+    color: #dddddd;
+    font-size: 18px;
+    max-width: 450px;
+    text-align: left;
+}
+
+.capa-texto a {
+    display: inline-block;
+    background-color: #80c342;
+    color: #101410;
+    padding: 14px 24px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.capa-texto a:hover {
+    background-color: white;
+    color: #101410;
+}
+
+.capa-imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+    border: none;
+
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.capa-imagem img {
+    display: block;
+    width: 100%;
+    max-width: 530px;
+    height: 570px;
+
+    object-fit: contain;
+    object-position: bottom center;
+
+    border-radius: 0;
+}
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    padding: 30px 15px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+main h2 {
+    color: #80c342;
+    font-size: 28px;
+    border-left: 4px solid #80c342;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+main h3 {
+    color: #a1d66d;
+    font-size: 21px;
+}
+
+main p {
+    color: #dddddd;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* =================================
+   CARTÕES
+================================= */
+
+main div {
+    background-color: #1b211c;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #30452e;
+    border-radius: 10px;
+}
+
+/* =================================
+   PERSONAGENS
+================================= */
+
+.personagem {
+    background-color: #1a211b;
+    border: 1px solid #416b32;
+    border-left: 5px solid #80c342;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.personagem:hover {
+    background-color: #222d23;
+    border-color: #80c342;
+}
+
+/* PINS COM INICIAIS */
+
+.pin {
+    background-color: #80c342;
+    color: #101410;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+    border: 3px solid #b2e58a;
+}
+
+/* =================================
+   LISTAS
+================================= */
+
+ul, ol {
+    padding-left: 30px;
+    color: #dddddd;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #80c342;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+    color: #a1d66d;
+}
+
+main a {
+    display: inline-block;
+    background-color: #315c2b;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+main a:hover {
+    background-color: #80c342;
+    color: #101410;
+}
+
+/* =================================
+   DESTAQUES
+================================= */
+
+strong {
+    color: #a1d66d;
+}
+
+span {
+    color: #80c342;
+    font-weight: bold;
+}
+
+/* =================================
+   LINHAS
+================================= */
+
+hr {
+    border: none;
+    border-top: 1px solid #416b32;
+    margin: 30px 0;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    background-color: #142b1b;
+    border-top: 3px solid #80c342;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+    color: #b8c9b4;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    body > div {
+        width: 96%;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    header h2 {
+        font-size: 19px;
+    }
+
+    nav li {
+        display: block;
+        margin: 12px;
+    }
+
+    /* CAPA NO CELULAR */
+
+    .capa {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+        min-height: auto;
+    }
+
+    .capa-texto {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .capa-texto h1 {
+        font-size: 40px;
+    }
+
+    .capa-texto h2 {
+        font-size: 28px;
+    }
+
+    .capa-texto p {
+        text-align: center;
+    }
+
+    .capa-imagem {
+        width: 100%;
+    }
+
+    .capa-imagem img {
+        width: 100%;
+        height: 430px;
+        object-fit: contain;
+    }
+
+    main {
+        padding: 15px 5px;
+    }
+
+    main div {
+        padding: 18px;
+    }
+
+    main h2 {
+        font-size: 23px;
+    }
+
+    .personagem {
+        padding: 20px;
+    }
+
+    .pin {
+        width: 65px;
+        height: 65px;
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .capa-texto h1 {
+        font-size: 32px;
+    }
+
+    .capa-imagem img {
+        height: 350px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+}
